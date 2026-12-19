@@ -3,6 +3,7 @@
 // const element = document.querySelector('input')
 // //console.log(element.attributes) ouuu
 // console.log(element.value)
+//console.log(element.src)
 
 const element = document.querySelector('h1')
 //element.innerText = "Hello World"
@@ -37,7 +38,7 @@ element3.onkeypress = () => {
 }
 
 ////////////////////////////////
-//consegue ver ddetalhamete tecla por tecla q foi digitada
+//consegue ver detalhadamente tecla por tecla q foi digitada
 const element4 = document.querySelector('input')
 element4.onkeypress = (event) => {
     console.log(event)
